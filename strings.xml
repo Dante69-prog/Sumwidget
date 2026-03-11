@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Součet Widget</string>
+    <string name="enter_numbers">Zadej čísla (max 7)</string>
+    <string name="save">Uložit a zobrazit widget</string>
+    <string name="sum_label">Součet</string>
+    <string name="number_hint">Číslo %d</string>
+    <string name="tap_to_edit">Klepni pro úpravu čísel</string>
+</resources>
